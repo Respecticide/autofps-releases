@@ -4,7 +4,7 @@ Keeps your games at your target FPS by measuring them and tuning their graphics 
 
 ## Download
 
-**[Download AutoFPS-Setup.exe](https://github.com/Respecticide/autofps-releases/raw/main/AutoFPS-Setup.exe)** (version 0.2.5, preview, Windows 10/11)
+**[Download AutoFPS-Setup.exe](https://github.com/Respecticide/autofps-releases/raw/main/AutoFPS-Setup.exe)** (version 0.2.21, preview, Windows 10/11)
 
 ## Install
 
